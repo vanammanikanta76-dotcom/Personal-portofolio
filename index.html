@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Developer Portfolio</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <nav class="navbar">
+        <div class="logo">DevPortfolio</div>
+        <ul class="nav-links">
+            <li><a href="#about">About</a></li>
+            <li><a href="#projects">Projects</a></li>
+            <li><a href="#contact">Contact</a></li>
+        </ul>
+    </nav>
+
+    <header class="hero">
+        <h1>Hi, I'm <span class="highlight">Your Name</span></h1>
+        <p>Frontend Developer in Training</p>
+        <a href="#projects" class="btn">See My Work</a>
+    </header>
+
+    <section id="about" class="section">
+        <h2>About Me</h2>
+        <p class="about-text">
+            I am a web developer learning to build clean, responsive, and functional web applications. 
+            Currently mastering HTML, CSS, and modern JavaScript.
+        </p>
+        <div class="skills-container">
+            <span class="skill-badge">HTML5</span>
+            <span class="skill-badge">CSS3</span>
+            <span class="skill-badge">JavaScript</span>
+            <span class="skill-badge">Responsive Design</span>
+        </div>
+    </section>
+
+    <section id="projects" class="section alt-bg">
+        <h2>My Projects</h2>
+        <div class="projects-grid">
+            
+            <div class="project-card">
+                <h3>To-Do Web App</h3>
+                <p>A task management application featuring local storage persistence.</p>
+                <span class="tech-stack">JavaScript / HTML / CSS</span>
+            </div>
+
+            <div class="project-card">
+                <h3>Product Showcase</h3>
+                <p>An e-commerce product catalog with interactive filter and sort arrays.</p>
+                <span class="tech-stack">JavaScript DOM</span>
+            </div>
+
+            <div class="project-card">
+                <h3>Portfolio Site</h3>
+                <p>A responsive multi-section portfolio displaying current progress.</p>
+                <span class="tech-stack">CSS Grid / Flexbox</span>
+            </div>
+
+        </div>
+    </section>
+
+    <section id="contact" class="section">
+        <h2>Get In Touch</h2>
+        <form id="contact-form" class="form-container">
+            <input type="text" id="user-name" placeholder="Name" required>
+            <input type="email" id="user-email" placeholder="Email Address" required>
+            <textarea id="user-message" rows="5" placeholder="Your Message..." required></textarea>
+            <button type="submit" class="btn">Send Message</button>
+        </form>
+    </section>
+
+    <footer>
+        <p>&copy; 2026 Your Name. All rights reserved.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
